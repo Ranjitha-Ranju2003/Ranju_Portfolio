@@ -16,17 +16,19 @@ const Hero = () => {
       <div className="container mx-auto px-6 pt-24">
         <div className="max-w-3xl">
           <p className="text-muted-foreground text-lg mb-2 animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
-            I'm a
+            Hi, I'm
           </p>
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-black leading-[0.95] mb-6 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
-            <span className="text-foreground">FULL STACK</span>
+            <span className="text-foreground">RANJITHA R</span>
             <br />
-            <span className="text-gradient">SOFTWARE</span>
-            <br />
-            <span className="text-foreground">DEVELOPER.</span>
           </h1>
+          <p className="font-display text-4xl md:text-6xl lg:text-7xl font-black leading-[0.95] mb-3 animate-fade-in-up" style={{ animationDelay: "0.2s" }}>
+            <span className="text-gradient">Full Stack</span>
+            <br />
+            <span className="text-foreground">Software Developer</span>
+          </p>
           <p className="text-muted-foreground text-lg mb-8 animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
-            Java | Spring Boot | React | SQL
+            Java | Spring Boot | React JS | SQL
           </p>
           <button
             onClick={scrollToProjects}

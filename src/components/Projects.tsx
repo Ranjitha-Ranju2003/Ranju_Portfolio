@@ -7,6 +7,7 @@ const projects = [
     title: "HRMS Payroll Management System",
     desc: "Employee payroll and attendance management system built with Java + Spring Boot backend, REST APIs and MySQL database, React JS frontend.",
     tags: ["Java", "Spring Boot", "React JS", "MySQL"],
+    git: "https://github.com/Ranjitha-Ranju2003/HRMS_Project.git"
   },
   {
     num: "02",
@@ -14,6 +15,7 @@ const projects = [
     title: "Personal Portfolio Website",
     desc: "Responsive portfolio using HTML, CSS, JavaScript, React JS. Showcases projects, skills, and profile with modern design.",
     tags: ["HTML", "CSS", "JavaScript", "React JS"],
+    git: "https://github.com/Ranjitha-Ranju2003/Ranju_Portfolio.git"
   },
   {
     num: "03",
@@ -21,6 +23,8 @@ const projects = [
     title: "Book My Show",
     desc: "Static web page UI design using HTML & CSS. Designed to showcase my knowledge on HTML and CSS with pixel-perfect layouts.",
     tags: ["HTML", "CSS"],
+    git: "https://github.com/Ranjitha-Ranju2003/BookMyShow.git",
+    view: "https://ranju-bookmyshow.netlify.app/"
   }
 ];
 
@@ -37,13 +41,24 @@ const Projects = () => {
               className={`flex flex-col ${i % 2 !== 0 ? "md:flex-row-reverse" : "md:flex-row"} gap-8 items-center`}
             >
               {/* Card placeholder */}
-              <div className="w-full md:w-1/2">
+              {/* <div className="w-full md:w-1/2">
                 <div className="card-glass rounded-2xl p-1 hover-glow group">
                   <div className="rounded-xl bg-navy-light/50 h-56 md:h-64 flex items-center justify-center">
-                    {/* <span className="font-display text-6xl font-bold text-primary/20 group-hover:text-primary/40 transition-colors">
+                    <span className="font-display text-6xl font-bold text-primary/20 group-hover:text-primary/40 transition-colors">
                       {project.img}
-                    </span> */}
+                    </span>
                     <img src={project.img} style={{ borderRadius: "15px", height: "100%", width: "100%" }} />
+                  </div>
+                </div>
+              </div> */}
+
+              <div className="w-full md:w-1/2 flex justify-center">
+                <div className="card-glass rounded-2xl p-1 hover-glow group max-w-sm">
+                  <div className="rounded-xl bg-navy-light/50 h-56 md:h-64 flex items-center justify-center">
+                    <img
+                      src={project.img}
+                      style={{ borderRadius: "15px", height: "100%", width: "100%", objectFit: "cover" }}
+                    />
                   </div>
                 </div>
               </div>
@@ -61,12 +76,29 @@ const Projects = () => {
                   ))}
                 </div>
                 <div className="flex gap-4">
-                  <a href="#" className="text-primary text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">
+                  {/* <a href="#" className="text-primary text-sm font-semibold inline-flex items-center gap-1 hover:gap-2 transition-all">
                     Read more <ArrowRight size={14} />
                   </a>
                   <a href="https://github.com/Ranjitha-Ranju2003/HRMS_Project.git" className="text-muted-foreground text-sm font-semibold inline-flex items-center gap-1 hover:text-foreground transition-colors">
                     <Github size={14} /> GitHub
+                  </a> */}
+                  <a
+                    href={project.git}
+                    className="gradient-primary text-primary-foreground px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity" style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+                    <Github size={14} /> GitHub
                   </a>
+                  {project.view && (
+                    <a
+                      href={project.view}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="gradient-primary text-primary-foreground px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity"
+                      style={{ display: "flex", alignItems: "center", gap: "10px" }}
+                    >
+                      View
+                    </a>
+                  )}
+
                 </div>
               </div>
             </div>

@@ -7,7 +7,7 @@ const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // placeholder
-    alert("Message sent! (Demo)");
+    alert("Message sent Successfully");
     setForm({ name: "", email: "", message: "" });
   };
 
@@ -21,12 +21,12 @@ const Contact = () => {
           <div>
             <h3 className="text-2xl font-bold text-foreground mb-6">Drop Me a Message</h3>
             <div className="space-y-5">
-              <a href="tel:+919535204318" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
+              {/* <a href="tel:+919535204318" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
                 <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center flex-shrink-0">
                   <Phone size={18} className="text-primary-foreground" />
                 </div>
                 +91 9535204318
-              </a>
+              </a> */}
               <a href="mailto:ranjitharanju062003@gmail.com" className="flex items-center gap-4 text-muted-foreground hover:text-foreground transition-colors">
                 <div className="w-10 h-10 rounded-lg gradient-primary flex items-center justify-center flex-shrink-0">
                   <Mail size={18} className="text-primary-foreground" />
